@@ -70,7 +70,7 @@ If you are interested in my research or have any questions, you can contact me v
   Bo Liu, Yuan Xie, Junan Chen, **Fujun Han**  
   **arXiv preprint**, 2026
 
-  - **[2026.09.24]** Dual-Pronged LoRA: Achieving Near-Zero Forgetting and High-Performance Adaptation for MLLMs  
+- **[2026.09.24]** Dual-Pronged LoRA: Achieving Near-Zero Forgetting and High-Performance Adaptation for MLLMs  
   Jingqi Ye, Haonan He, Minglei Li, **Fujun Han**, Tao Chen, Peng Ye  
   **NeurIPS**, 2026 **(CCF-A)**
 
