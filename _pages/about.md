@@ -19,7 +19,7 @@ If you are interested in my research or have any questions, you can contact me v
 ## 🔥 News
 
 
-## [2026.11.21] [Hidden Sensitivity in LLM Pre-training: A Dynamic System View](https://arxiv.org/abs/2611.28830)
+* **[2026.11.21]** ## [Hidden Sensitivity in LLM Pre-training: A Dynamic System View](https://arxiv.org/abs/2611.28830)
 
 *arXiv preprint*, 2026  
 Bo Liu, Yuan Xie, Junan Chen, **Fujun Han**
