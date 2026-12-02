@@ -59,11 +59,11 @@ If you are interested in my research or have any questions, you can contact me v
   **AAAI 2027**, 2026
 
 - **[2026.11.29]** [When Instruction-Visual Binding Weakens: Diagnosing and Mitigating Hallucinations in Large Vision-Language Models](https://arxiv.org/abs/2611.39304)  
-  Jiahui Hu, Bo Liu, Xiaolong Luo, Yuan Xie, Dan Liu, Huamin Wang, **Fujun Han**  
+  Jiahui Hu, Bo Liu, Xiaolong Luo, Yuan Xie, Dan Liu, Huamin Wang, **Fujun Han**\*  
   **arXiv preprint**, 2026
 
 - **[2026.11.28]** [Tell Models Where to Deviate: Fine-Grained Dynamic Residual Steering for Mitigating Hallucinations in Large Vision-Language Models](https://arxiv.org/abs/2611.38994)  
-  Jiahui Hu, Xiaolong Luo, Huamin Wang, **Fujun Han**  
+  Jiahui Hu, Xiaolong Luo, Huamin Wang, **Fujun Han**\*  
   **arXiv preprint**, 2026
 
 - **[2026.11.21]** [Hidden Sensitivity in LLM Pre-training: A Dynamic System View](https://arxiv.org/abs/2611.28830)  
