@@ -77,3 +77,7 @@ If you are interested in my research or have any questions, you can contact me v
 - **[2026.09.24]** ConfDet: Learning Reliable Confidence for MLLM-based Detection  
   Xuanjie Mao, Peng Ye, Ziteng Ma, Lin Zhang, Jiakang Yuan, Haoyu Zhang, **Fujun Han**, Jiayuan Fan, Tao Chen  
   **NeurIPS**, **(CCF-A)**
+
+- **[2026.08.09]** S2-SFDA: Spatial-Selective Information Filter-Driven for Source-Free Cross-Domain Infrared Small Target Detection  
+  Ke Li, **Fujun Han**, Yining Wang, Kewen Huang, Bowen Duan, Yan Tian  
+  **IEEE Transactions on Geoscience and Remote Sensing**, **(CCF-B)**
