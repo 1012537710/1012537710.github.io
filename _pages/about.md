@@ -48,15 +48,15 @@ If you are interested in my research or have any questions, you can contact me v
 
 - **[2026.12.01]** ADEPT: Adaptive Dual-path Evolution with Per-user Tuning for Graph-based Recommendation  
   Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jingqi Ye, **Fujun Han**\*  
-  **AAAI 2027**, 2026 **(CCF-A)**
+  **AAAI 2027**, **(CCF-A)**
 
 - **[2026.12.01]** Cochlea-Inspired Decoupled Spiking Attention for Efficient and Robust Audio Recognition  
   Xun Su, Huaming Wang, Hangchi Shen, Feng Chen, **Fujun Han**  
-  **AAAI 2027**, 2026 **(CCF-A)**
+  **AAAI 2027**, **(CCF-A)**
   
 - **[2026.12.01]** PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing  
   Yining Wang, **Fujun Han**, Ke Li, Shicheng Dai, Longfei Yu, Zhaohui Peng  
-  **AAAI 2027**, 2026 **(CCF-A)**
+  **AAAI 2027**, **(CCF-A)**
 
 - **[2026.11.29]** When Instruction-Visual Binding Weakens: Diagnosing and Mitigating Hallucinations in Large Vision-Language Models  
   Jiahui Hu, Bo Liu, Xiaolong Luo, Yuan Xie, Dan Liu, Huamin Wang, **Fujun Han**\*  
@@ -72,8 +72,8 @@ If you are interested in my research or have any questions, you can contact me v
 
 - **[2026.09.24]** Dual-Pronged LoRA: Achieving Near-Zero Forgetting and High-Performance Adaptation for MLLMs  
   Jingqi Ye, Haonan He, Minglei Li, **Fujun Han**, Tao Chen, Peng Ye  
-  **NeurIPS**, 2026 **(CCF-A)**
+  **NeurIPS**, **(CCF-A)**
 
 - **[2026.09.24]** ConfDet: Learning Reliable Confidence for MLLM-based Detection  
   Xuanjie Mao, Peng Ye, Ziteng Ma, Lin Zhang, Jiakang Yuan, Haoyu Zhang, **Fujun Han**, Jiayuan Fan, Tao Chen  
-  **NeurIPS**, 2026 **(CCF-A)**
+  **NeurIPS**, **(CCF-A)**
