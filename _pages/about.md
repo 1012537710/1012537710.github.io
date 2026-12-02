@@ -66,6 +66,6 @@ If you are interested in my research or have any questions, you can contact me v
   Jiahui Hu, Xiaolong Luo, Huamin Wang, **Fujun Han**\*  
   **arXiv preprint**, 2026
 
-- **[2026.11.21]** Hidden Sensitivity in LLM Pre-training: A Dynamic System View
+- **[2026.11.21]** Hidden Sensitivity in LLM Pre-training: A Dynamic System View  
   Bo Liu, Yuan Xie, Junan Chen, **Fujun Han**  
   **arXiv preprint**, 2026
