@@ -43,3 +43,9 @@ If you are interested in my research or have any questions, you can contact me v
 * **[2024.05.07]** A paper was accepted by **IEEE Transactions on Automation Science and Engineering** (CCF-B).🎉
 * **[2024.02.20]** A paper was accepted by **IEEE Transactions on Intelligent Vehicles**.🎉
 * **[2020.07.20]** A paper was accepted by **Journal of Cleaner Production**.🎉
+
+## 📝 Publications
+
+- **[2026.11.21]** [Hidden Sensitivity in LLM Pre-training: A Dynamic System View](https://arxiv.org/abs/2611.28830)  
+  Bo Liu, Yuan Xie, Junan Chen, **Fujun Han**  
+  **arXiv preprint**, 2026
