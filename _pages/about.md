@@ -48,6 +48,7 @@ If you are interested in my research or have any questions, you can contact me v
 
 - **[2026.12.01]** ADEPT: Adaptive Dual-path Evolution with Per-user Tuning for Graph-based Recommendation  
   Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jinqi Ye, **Fujun Han**\*
+  
   **AAAI 2027**, 2026
 
 - **[2026.12.01]** PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing  
