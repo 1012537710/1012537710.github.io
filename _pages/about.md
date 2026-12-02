@@ -46,23 +46,6 @@ If you are interested in my research or have any questions, you can contact me v
 
 ## 📝 Publications
 
-<div style="
-  background: #f2f6fc;
-  border: 1px solid #d6e2f0;
-  border-radius: 10px;
-  padding: 14px 18px;
-  margin: 14px 0;
-  line-height: 1.7;
-">
-  <ul style="margin: 0; padding-left: 20px;">
-    <li style="margin: 0;">
-      <strong>[2026.11.21]</strong>
-      <a href="https://arxiv.org/abs/2611.28830"
-         style="text-decoration: underline;">
-        Hidden Sensitivity in LLM Pre-training: A Dynamic System View
-      </a><br>
-      Bo Liu, Yuan Xie, Junan Chen, <strong>Fujun Han</strong><br>
-      <strong>arXiv preprint</strong>, 2026
-    </li>
-  </ul>
-</div>
+- **[2026.11.21]** [Hidden Sensitivity in LLM Pre-training: A Dynamic System View](https://arxiv.org/abs/2611.28830)  
+  Bo Liu, Yuan Xie, Junan Chen, **Fujun Han**  
+  **arXiv preprint**, 2026
