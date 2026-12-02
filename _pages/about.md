@@ -44,15 +44,15 @@ If you are interested in my research or have any questions, you can contact me v
 * **[2024.02.20]** A paper was accepted by **IEEE Transactions on Intelligent Vehicles**.🎉
 * **[2020.07.20]** A paper was accepted by **Journal of Cleaner Production**.🎉
 
-## 📝 Publications
+%## 📝 Publications
 
-- **[2026.12.01]** ADEPT: Adaptive Dual-path Evolution with Per-user Tuning for Graph-based Recommendation  
-  Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jingqi Ye, **Fujun Han**\*  
-  **AAAI 2027**, **(CCF-A)**
+%- **[2026.12.01]** ADEPT: Adaptive Dual-path Evolution with Per-user Tuning for Graph-based Recommendation  
+  %Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jingqi Ye, **Fujun Han**\*  
+  %**AAAI 2027**, **(CCF-A)**
 
-- **[2026.12.01]** Cochlea-Inspired Decoupled Spiking Attention for Efficient and Robust Audio Recognition  
-  Xun Su, Huaming Wang, Hangchi Shen, Feng Chen, **Fujun Han**  
-  **AAAI 2027**, **(CCF-A)**
+%- **[2026.12.01]** Cochlea-Inspired Decoupled Spiking Attention for Efficient and Robust Audio Recognition  
+  %Xun Su, Huaming Wang, Hangchi Shen, Feng Chen, **Fujun Han**  
+  %**AAAI 2027**, **(CCF-A)**
   
 - **[2026.12.01]** PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing  
   Yining Wang, **Fujun Han**, Ke Li, Shicheng Dai, Longfei Yu, Zhaohui Peng  
