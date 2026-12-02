@@ -85,3 +85,7 @@ If you are interested in my research or have any questions, you can contact me v
 - **[2026.06.08]** ADA-IRSTD: Active Domain Adaptation for Cross-Domain Infrared Small Target Detection  
   Ke Li, **Fujun Han**, Yining Wang, Kewen Huang, Yan Tian  
   **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing**
+
+- **[2026.06.02]** ADA-IRSTD: Active Domain Adaptation for Cross-Domain Infrared Small Target Detection  
+  Bo Liu, Yuan Xie, Yuan Gao, Xiaolong Luo, Jingqi Ye, Peng Ye, Tao Chen, **Fujun Han**\*   
+  **arXiv preprint**, 2026
