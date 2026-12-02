@@ -50,12 +50,12 @@ If you are interested in my research or have any questions, you can contact me v
   Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jinqi Ye, **Fujun Han**\*  
   **AAAI 2027**, 2026
 
-- **[2026.12.01]** PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing  
-  Yining Wang, **Fujun Han**, Ke Li, Shicheng Dai, Longfei Yu, Zhaohui Peng  
-  **AAAI 2027**, 2026
-
 - **[2026.12.01]** Cochlea-Inspired Decoupled Spiking Attention for Efficient and Robust Audio Recognition  
   Xun Su, Huaming Wang, Hangchi Shen, Feng Chen, **Fujun Han**  
+  **AAAI 2027**, 2026
+  
+- **[2026.12.01]** PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing  
+  Yining Wang, **Fujun Han**, Ke Li, Shicheng Dai, Longfei Yu, Zhaohui Peng  
   **AAAI 2027**, 2026
 
 - **[2026.11.21]** [Hidden Sensitivity in LLM Pre-training: A Dynamic System View](https://arxiv.org/abs/2611.28830)  
