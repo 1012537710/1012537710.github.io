@@ -47,7 +47,7 @@ If you are interested in my research or have any questions, you can contact me v
 ## 📝 Publications
 
 - **[2026.12.01]** ADEPT: Adaptive Dual-path Evolution with Per-user Tuning for Graph-based Recommendation  
-  Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jinqi Ye, **Fujun Han**\*  
+  Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jingqi Ye, **Fujun Han**\*  
   **AAAI 2027**, 2026 **(CCF-A)**
 
 - **[2026.12.01]** Cochlea-Inspired Decoupled Spiking Attention for Efficient and Robust Audio Recognition  
