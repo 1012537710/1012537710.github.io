@@ -72,12 +72,16 @@ If you are interested in my research or have any questions, you can contact me v
 
 - **[2026.09.24]** Dual-Pronged LoRA: Achieving Near-Zero Forgetting and High-Performance Adaptation for MLLMs  
   Jingqi Ye, Haonan He, Minglei Li, **Fujun Han**, Tao Chen, Peng Ye  
-  **NeurIPS**, **(CCF-A)**
+  **NeurIPS 2026**, **(CCF-A)**
 
 - **[2026.09.24]** ConfDet: Learning Reliable Confidence for MLLM-based Detection  
   Xuanjie Mao, Peng Ye, Ziteng Ma, Lin Zhang, Jiakang Yuan, Haoyu Zhang, **Fujun Han**, Jiayuan Fan, Tao Chen  
-  **NeurIPS**, **(CCF-A)**
+  **NeurIPS 2026**, **(CCF-A)**
 
 - **[2026.08.09]** S2-SFDA: Spatial-Selective Information Filter-Driven for Source-Free Cross-Domain Infrared Small Target Detection  
   Ke Li, **Fujun Han**, Yining Wang, Kewen Huang, Bowen Duan, Yan Tian  
   **IEEE Transactions on Geoscience and Remote Sensing**, **(CCF-B)**
+
+- **[2026.06.08]** ADA-IRSTD: Active Domain Adaptation for Cross-Domain Infrared Small Target Detection  
+  Ke Li, **Fujun Han**, Yining Wang, Kewen Huang, Yan Tian  
+  **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing**
