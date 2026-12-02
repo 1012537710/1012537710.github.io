@@ -47,8 +47,8 @@ If you are interested in my research or have any questions, you can contact me v
 ## 📝 Publications
 
 <div style="
-  background: transparent;
-  border: 1px solid rgba(128, 128, 128, 0.35);
+  background: #f2f6fc;
+  border: 1px solid #d6e2f0;
   border-radius: 10px;
   padding: 14px 18px;
   margin: 14px 0;
