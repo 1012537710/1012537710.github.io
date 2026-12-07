@@ -101,7 +101,15 @@ If you are interested in my research or have any questions, you can contact me v
 - **[2026.04.24]** Can Multimodal Large Language Models Truly Understand Small Objects?  
   **Fujun Han**, Junan Chen, Xintong Zhu, Jingqi Ye, Xuanjie Mao, Tao Chen, Peng Ye   
   **arXiv preprint**, 2026
-  
+
+- **[2026.01.26]** OVID: Open-Vocabulary Intrusion Detection  
+  **Fujun Han**, Jingqi Ye, Chenglong Zhang, Peng Ye  
+  **ICLR 2026**, **(CCF-A)**
+
+- **[2026.01.26]** Gradient intrinsic dimensionality alignment: Narrowing the gap between low-rank adaptation and full fine-tuning  
+  Jingqi Ye, Haonan He, Minglei Li, **Fujun Han**, Tao Chen, Peng Ye  
+  **ICLR 2026**, **(CCF-A)**
+
 - **[2025.10.06]** MMIDNet: A multi-level mutual information disentanglement network for cross-domain infrared small target detection  
   Ke Li, **Fujun Han**, Yining Wang, Kewen Huang, Bo Yang, Yan Tian   
   **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing**
