@@ -62,7 +62,7 @@ If you are interested in my research or have any questions, you can contact me v
   Jiahui Hu, Bo Liu, Xiaolong Luo, Yuan Xie, Dan Liu, Huamin Wang, **Fujun Han**\*  
   **arXiv preprint**, 2026
 
-- **[2026.11.28]** Tell Models Where to Deviate: Fine-Grained Dynamic Residual Steering for Mitigating Hallucinations in Large Vision-Language Models 
+- **[2026.11.28]** Tell Models Where to Deviate: Fine-Grained Dynamic Residual Steering for Mitigating Hallucinations in Large Vision-Language Models  
   Jiahui Hu, Xiaolong Luo, Huamin Wang, **Fujun Han**\*  
   **arXiv preprint**, 2026
 
