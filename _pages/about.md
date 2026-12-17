@@ -47,6 +47,10 @@ If you are interested in my research or have any questions, you can contact me v
 
 ## 📝 Publications
 
+- **[2026.12.01]** AdaUpMoE: Adaptive Fine-grained Compression of Upcycled MoE Models  
+  Wentao Li, Peng Ye, Tianze Qiu, Chongjun Tu, Jinhan Mu, Yeqiang Wang, **Fujun Han**, Tao Chen  
+  **ICLR 2027**, **(CCF-A)**
+
 - **[2026.12.01]** ADEPT: Adaptive Dual-path Evolution with Per-user Tuning for Graph-based Recommendation  
   Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jingqi Ye, **Fujun Han**\*  
   **AAAI 2027**, **(CCF-A)**
