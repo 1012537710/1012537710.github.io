@@ -18,6 +18,7 @@ If you are interested in my research or have any questions, you can contact me v
 ---
 ## 🔥 News
 
+* **[2026.12.17]** A paper was accepted by **<font color=blue>ICLR 2027</font>** **(CCF-A)**.⭐
 * **[2026.12.01]** Three papers were accepted by **<font color=blue>AAAI 2027</font>** **(CCF-A)**.⭐⭐⭐
 * **[2026.11.29]** Our preprint, **"When Instruction–Visual Binding Weakens: Diagnosing and Mitigating Hallucinations in Large Vision-Language Models"**, is now available on **arXiv**.
 * **[2026.11.28]** Our preprint, **"Tell Models Where to Deviate: Fine-Grained Dynamic Residual Steering for Mitigating Hallucinations in Large Vision-Language Models"**, is now available on **arXiv**.
