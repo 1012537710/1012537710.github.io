@@ -47,7 +47,7 @@ If you are interested in my research or have any questions, you can contact me v
 
 ## 📝 Publications
 
-- **[2026.12.01]** AdaUpMoE: Adaptive Fine-grained Compression of Upcycled MoE Models  
+- **[2026.12.17]** AdaUpMoE: Adaptive Fine-grained Compression of Upcycled MoE Models  
   Wentao Li, Peng Ye, Tianze Qiu, Chongjun Tu, Jinhan Mu, Yeqiang Wang, **Fujun Han**, Tao Chen  
   **ICLR 2027**, **(CCF-A)**
 
